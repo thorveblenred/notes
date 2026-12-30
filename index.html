@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quick Notes PWA</title>
+  <!-- App theme colors -->
+  <meta name="theme-color" content="#1976d2" />
+  <!-- Link to CSS -->
+  <link rel="stylesheet" href="style.css" />
+  <!-- Link to Web App Manifest -->
+  <link rel="manifest" href="manifest.json" />
+  <!-- iOS-like icon / splash (optional but nice) -->
+  <link rel="apple-touch-icon" href="icon-192.png" />
+</head>
+<body>
+  <header class="app-header">
+    <h1>Quick Notes</h1>
+    <p>Type a note. It's saved automatically and works offline.</p>
+  </header>
+  <main class="app-main">
+    <textarea id="note" placeholder="Start typing your note here..."></textarea>
+    <div class="status" id="status">Saved</div>
+  </main>
+  <footer class="app-footer">
+    <small>Quick Notes PWA • Vanilla JS, HTML &amp; CSS</small>
+  </footer>
+
+  <!-- Main app script -->
+  <script src="app.js"></script>
+</body>
+</html>
